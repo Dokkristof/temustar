@@ -1,10 +1,10 @@
 /*
 File: rectangle.ts
-Author: Sallai András
-Copyright: 2025, Sallai András
+Author: Doktor Kristóf Márk
+Copyright: 2026, Doktor Kristóf Márk
 Group: szit
-Date: 2025-01-11
-Github: https://github.com/oktat/
+Date: 2026-02-03
+Github: https://github.com/dokkristof/
 Licenc: MIT
 */
 
